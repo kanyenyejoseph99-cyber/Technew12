@@ -32,6 +32,27 @@ export default defineConfig(() => {
           lang: 'fr',
           start_url: '/',
           scope: '/',
+          categories: ['business', 'productivity', 'utilities'],
+          shortcuts: [
+            {
+              name: 'Assistant Tech New',
+              short_name: 'Assistant',
+              url: '/?tab=chat',
+              icons: [{src: '/pwa-192x192.png', sizes: '192x192', type: 'image/png'}],
+            },
+            {
+              name: 'Services & Prix',
+              short_name: 'Services',
+              url: '/?tab=services',
+              icons: [{src: '/pwa-192x192.png', sizes: '192x192', type: 'image/png'}],
+            },
+            {
+              name: 'Contact Joseph',
+              short_name: 'Contact',
+              url: '/?tab=contact',
+              icons: [{src: '/pwa-192x192.png', sizes: '192x192', type: 'image/png'}],
+            },
+          ],
           icons: [
             {
               src: '/pwa-192x192.png',
