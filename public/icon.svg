@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TECH NEW">
+  <rect width="128" height="128" rx="28" fill="#060A14"/>
+  <path d="M24 38h44v12H52v40H40V50H24z" fill="#38BDF8"/>
+  <path d="M68 90V38h12l20 30V38h12v52h-12L80 60v30z" fill="#F8FAFC"/>
+</svg>
